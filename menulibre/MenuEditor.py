@@ -107,7 +107,12 @@ def get_default_menu():
     """Return the filename of the default application menu."""
     prefixes = [
         util.getDefaultMenuPrefix(),
-        ''
+        '',
+        'xfce-',
+        'gnome-',
+        'mate-',
+        'cinnamon-',
+        'lxde-'
     ]
     user_basedir = util.getUserMenusDirectory()
     for prefix in prefixes:
